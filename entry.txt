@@ -1,0 +1,12 @@
+72-HOUR $500 PLAYBOOK - Shopify dashboards
+
+BUYER: Solo Shopify sellers at $10-80k/mo who hand-track sales in a spreadsheet. Pain: no daily profit number, 3+ hrs/week on reporting.
+
+DAY 1: On Upwork search "Shopify Google Sheets dashboard", sort Newest; reply to posts <24h old from clients with hire history. DM 10 sellers in r/shopify's "What's your revenue" thread.
+
+PITCH (verbatim, Upwork proposal + Reddit DM):
+"Hi [name] - I build a self-refreshing Google Sheet that pulls your Shopify orders each morning: revenue, refunds, profit after COGS, top 5 SKUs. No app, no monthly fee. I ship a demo on YOUR data in 24h; pay $500 only if it's exactly right. 2 slots left this week - want the demo link?"
+
+DAY 2-3, DELIVER (AI assistant writes it): a Google Apps Script hitting the Shopify Admin API (read_orders) on a daily trigger, writing those metrics + a chart to the Sheet. Test on their CSV.
+
+PAID: Upwork fixed-price milestone, $500 on delivery, or PayPal invoice. One client = done.
